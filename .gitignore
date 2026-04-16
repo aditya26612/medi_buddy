@@ -1,0 +1,18 @@
+# --- Node.js Backend ---
+backend/node_modules/
+backend/.env
+
+# --- Android App ---
+mobile_app/.gradle/
+mobile_app/local.properties
+mobile_app/.cxx/
+mobile_app/build/
+mobile_app/captures/
+mobile_app/*.iml
+mobile_app/.externalNativeBuild
+mobile_app/.navigation/
+
+# --- System/IDE ---
+.idea/
+.DS_Store
+*.log
